@@ -1,0 +1,3 @@
+modelo,roc_auc_cv,melhores_parametros
+Regressão Logística,0.7146273283564126,"{'classificador__C': 10, 'classificador__class_weight': None}"
+Árvore de Decisão,0.6770212112860794,"{'classificador__class_weight': 'balanced', 'classificador__criterion': 'entropy', 'classificador__max_depth': 3, 'classificador__min_samples_leaf': 20}"
