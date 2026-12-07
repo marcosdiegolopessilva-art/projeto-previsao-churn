@@ -157,3 +157,11 @@
 - Incluidas limitacoes dos resultados sinteticos, instrucoes para executar localmente, estrutura de pastas e figuras dos relatorios.
 - Criado reports/material_portfolio.md com post para LinkedIn, tres pontos para curriculo e duas perguntas de entrevista com respostas.
 - URL final adicionada ao topo do README: https://projeto-previsao-churn-9b9hueops9bvm37kkrsl5g.streamlit.app/simulador
+
+## Auditoria final do projeto
+
+- Revisados o app, as paginas, o carregamento do pipeline, scripts de modelagem, dados versionados, dependencias e documentacao.
+- Corrigida a classificacao na fronteira de 30%: clientes exatamente no limiar agora aparecem como risco medio, em alinhamento com a previsao de churn e com a faixa definida no app.
+- Pipeline carregado com scikit-learn 1.9.1; previsoes reproduzidas nos 5.000 registros e metricas do teste confirmadas: accuracy 0,783; precision 0,406; recall 0,348; F1 0,375; ROC-AUC 0,685.
+- Compilacao Python concluida; base processada sem valores ausentes ou IDs duplicados; artefato do modelo com 6.523 bytes; busca por credenciais no repositorio sem ocorrencias.
+- Os resultados continuam sendo demonstrativos: o modelo foi treinado em dados sinteticos e nao esta validado para clientes reais.

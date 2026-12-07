@@ -44,13 +44,12 @@ def carregar_carteira_pontuada() -> pd.DataFrame:
     carteira = base.copy()
     carteira["probabilidade_churn"] = probabilidades
     carteira["previsto_churn"] = probabilidades >= limiar
-    carteira["faixa_risco"] = pd.cut(
-        probabilidades,
-        bins=[-float("inf"), 0.30, 0.60, float("inf")],
-        labels=["Baixo", "Médio", "Alto"],
-        right=True,
-        include_lowest=True,
-    ).astype("string")
+    # Mantém a fronteira de 30% consistente com previsto_churn: exatamente
+    # no limiar, o cliente já está sinalizado e deve aparecer como risco médio.
+    faixas = pd.Series("Alto", index=carteira.index, dtype="string")
+    faixas.loc[probabilidades <= 0.60] = "Médio"
+    faixas.loc[probabilidades < limiar] = "Baixo"
+    carteira["faixa_risco"] = faixas
     return carteira
 
 
