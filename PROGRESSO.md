@@ -1,6 +1,6 @@
 # Progresso do projeto
 
-## Etapa atual: 10 — Deploy e portfólio (Passo 5: repositório local criado; aguardando GitHub)
+## Etapa atual: 10 - Deploy e portfolio (Passo 7 concluido; app publicado e README atualizado)
 
 - Criada a estrutura de pastas e o arquivo de dependências.
 - Criado um gerador reproduzível de dados fictícios (`random_state=42`), com churn influenciado por chamados, atrasos, tempo de contrato e uso.
@@ -129,4 +129,31 @@
 - Criado `.gitignore` para ambientes virtuais, caches, configurações locais e segredos; `models/` e `data/processed/` permanecem rastreáveis.
 - Inicializado o repositório Git na branch `main` e criado o commit inicial do projeto.
 - Conferido o stage: incluiu `models/modelo_churn.joblib` e os dois CSVs de `data/processed/`; `.venv/` ficou ignorado.
-- Falta a estudante criar o repositório público no GitHub e executar `git remote add`/`git push`; instruções serão dadas nesta etapa.
+- Reposit?rio p?blico marcosdiegolopessilva-art/projeto-previsao-churn criado e commit enviado ? branch main; origin configurado e branch local acompanhando origin/main.
+
+
+## Etapa 10 ? Passo 5: publica??o no GitHub conclu?da
+
+- Reposit?rio p?blico criado em https://github.com/marcosdiegolopessilva-art/projeto-previsao-churn.
+- Envio conclu?do: branch local main publicada e configurada para acompanhar origin/main.
+- Pr?ximo: Passo 6 ? autorizar o Streamlit Community Cloud e implantar app.py.
+
+
+## Etapa 10 ? Passo 6: acesso ao Streamlit Community Cloud
+
+- A estudante entrou no painel do Streamlit Community Cloud com a conta GitHub marcosdiegolopessilva-art.
+- Pr?ximo: criar um app novo conectado ao reposit?rio projeto-previsao-churn, branch main, arquivo app.py.
+
+
+## Etapa 10 ? Passo 6: deploy conclu?do
+
+- App publicado no Streamlit Community Cloud a partir do reposit?rio p?blico, branch main e arquivo app.py.
+- App publicado e URL final registrada no README.
+
+## Etapa 10 - Passo 7: README de portfolio
+
+- Reescrito o README com descricao do app, base ficticia, arquitetura, etapas, comparacao de algoritmos, metricas finais, insights e recomendacoes de negocio.
+- Documentado o Pipeline: quatro atributos derivados, imputacao, escala, One-Hot Encoding, Regressao Logistica, probabilidade sigmoide e limiar de 30%.
+- Incluidas limitacoes dos resultados sinteticos, instrucoes para executar localmente, estrutura de pastas e figuras dos relatorios.
+- Criado reports/material_portfolio.md com post para LinkedIn, tres pontos para curriculo e duas perguntas de entrevista com respostas.
+- URL final adicionada ao topo do README: https://projeto-previsao-churn-9b9hueops9bvm37kkrsl5g.streamlit.app/simulador
